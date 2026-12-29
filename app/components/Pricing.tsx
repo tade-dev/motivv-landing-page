@@ -1,78 +1,63 @@
 import ScrollReveal from "./ScrollReveal";
 
+const APP_STORE = "https://apps.apple.com/gb/app/motivv/id6763412889?mt=12";
+
+const plans = [
+  {
+    name: "Monthly",
+    price: "£6.99",
+    cadence: "per month",
+    note: "Cancel any time in your App Store settings.",
+    featured: false,
+  },
+  {
+    name: "Yearly",
+    price: "£34.99",
+    cadence: "per year",
+    note: "Billed once a year.",
+    featured: true,
+  },
+  {
+    name: "Lifetime",
+    price: "£79.99",
+    cadence: "one time",
+    note: "Pay once, keep Pro.",
+    featured: false,
+  },
+];
+
+const chips = [
+  "Unlimited projects",
+  "App and site blocking",
+  "Apple Watch app",
+  "Full history and CSV export",
+];
+
 export default function Pricing() {
   return (
-    <section className="pricing" id="pricing">
-      <div className="ambient" />
-      <div className="inner">
-        <ScrollReveal>
-          <p className="eyebrow">PRICING</p>
-        </ScrollReveal>
-        <ScrollReveal>
-          <h2>
-            £7.99.
-            <br />
-            Yours forever.
-          </h2>
-        </ScrollReveal>
-        <ScrollReveal>
-          <p>
-            Most productivity apps charge that monthly. Motivv charges it once.
-          </p>
-        </ScrollReveal>
-
-        <ScrollReveal>
-          <div className="price-card">
-            <div className="pill">ONE-TIME PURCHASE</div>
-
-            <div className="price-row">
-              <div className="price">£7.99</div>
-              <div className="forever">forever</div>
-            </div>
-            <p className="sub-line">
-              No subscriptions. No upsells. No &ldquo;lifetime access&rdquo;
-              trick.
-            </p>
-
-            <div className="feat-list">
-              <div className="feat">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00D4A8" strokeWidth="2.5">
-                  <polyline points="20 6 9 17 4 12" />
-                </svg>{" "}
-                Real-time work rate scoring
-              </div>
-              <div className="feat">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00D4A8" strokeWidth="2.5">
-                  <polyline points="20 6 9 17 4 12" />
-                </svg>{" "}
-                Six-month activity heatmap
-              </div>
-              <div className="feat">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00D4A8" strokeWidth="2.5">
-                  <polyline points="20 6 9 17 4 12" />
-                </svg>{" "}
-                App-level focus tracking
-              </div>
-              <div className="feat">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00D4A8" strokeWidth="2.5">
-                  <polyline points="20 6 9 17 4 12" />
-                </svg>{" "}
-                Menu bar dashboard, CSV export, iCloud sync
-              </div>
-              <div className="feat">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00D4A8" strokeWidth="2.5">
-                  <polyline points="20 6 9 17 4 12" />
-                </svg>{" "}
-                Every future v1.x update included
-              </div>
-            </div>
-
-            <a href="https://apps.apple.com/gb/app/motivv/id6763412889?mt=12" className="cta">
-              Get on Mac App Store
+    <section className="section" id="pricing">
+      <ScrollReveal>
+        <p className="eyebrow">Pricing</p>
+        <h2>Pick how you pay.</h2>
+        <p className="lede narrow">Every plan unlocks Motivv Pro.</p>
+      </ScrollReveal>
+      <div className="plans">
+        {plans.map((plan) => (
+          <ScrollReveal className={`plan${plan.featured ? " featured" : ""}`} key={plan.name}>
+            <p className="plan-name">{plan.name}</p>
+            <p className="plan-price">{plan.price}</p>
+            <p className="plan-cadence">{plan.cadence}</p>
+            <p className="plan-note">{plan.note}</p>
+            <a className={plan.featured ? "btn-primary" : "btn-ghost"} href={APP_STORE}>
+              Get Motivv
             </a>
-            <p className="small">Free download &middot; Unlock with one purchase</p>
-          </div>
-        </ScrollReveal>
+          </ScrollReveal>
+        ))}
+      </div>
+      <div className="chips">
+        {chips.map((chip) => (
+          <span key={chip}>{chip}</span>
+        ))}
       </div>
     </section>
   );

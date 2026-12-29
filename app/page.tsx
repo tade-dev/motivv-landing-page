@@ -1,11 +1,14 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import TrustBar from "./components/TrustBar";
 import HowItWorks from "./components/HowItWorks";
-import Feature from "./components/Feature";
+import Blocking from "./components/Blocking";
+import Recap from "./components/Recap";
+import StartFrom from "./components/StartFrom";
+import Watch from "./components/Watch";
+import Windows from "./components/Windows";
 import Pricing from "./components/Pricing";
 import Privacy from "./components/Privacy";
-import BuiltBy from "./components/BuiltBy";
+import Faq from "./components/Faq";
 import Footer from "./components/Footer";
 
 export default function Home() {
@@ -13,12 +16,15 @@ export default function Home() {
     <>
       <Navbar />
       <Hero />
-      <TrustBar />
       <HowItWorks />
-      <Feature />
+      <Blocking />
+      <Recap />
+      <StartFrom />
+      <Watch />
+      <Windows />
       <Pricing />
       <Privacy />
-      <BuiltBy />
+      <Faq />
       <Footer />
     </>
   );
