@@ -20,21 +20,18 @@ export const metadata: Metadata = {
       "Start a focus block on a project. Motivv keeps distractions out while you work, then tells you plainly what you got done.",
     url: "https://motivv.xyz",
     type: "website",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Motivv" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Motivv — Say what you’re working on",
     description:
       "Start a focus block on a project. Motivv keeps distractions out while you work, then tells you plainly what you got done.",
+    images: ["/og.png"],
   },
+  manifest: "/site.webmanifest",
   other: {
     "theme-color": "#F6F4F0",
-  },
-  icons: {
-    icon: {
-      url: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none'%3E%3Cpath d='M6 27V14.5C6 8.7 10.5 4 16 4s10 4.7 10 10.5V27' stroke='%235B4FFF' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M11.5 27V16.2c0-2.7 2-4.8 4.5-4.8s4.5 2.1 4.5 4.8V27' stroke='%235B4FFF' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E",
-      type: "image/svg+xml",
-    },
   },
 };
 

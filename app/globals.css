@@ -79,7 +79,12 @@ img { display: block; max-width: 100%; }
   font-weight: 600;
   letter-spacing: -0.03em;
 }
-.brand svg { color: var(--violet); }
+.brand-lockup,
+.brand-lockup img {
+  display: block;
+  height: 22px;
+  width: auto;
+}
 
 .nav-links {
   display: flex;
@@ -598,7 +603,10 @@ img { display: block; max-width: 100%; }
   color: var(--text);
   font-weight: 650;
 }
-.footer-brand svg { color: var(--violet); }
+.footer-brand .brand-lockup,
+.footer-brand .brand-lockup img {
+  height: 18px;
+}
 .footer-links { display: flex; gap: 16px; }
 
 .fade-rise {

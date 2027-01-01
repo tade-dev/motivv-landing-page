@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Footer from "../components/Footer";
+import Logo from "../components/Logo";
 
 export const metadata: Metadata = {
   title: "Terms of Service — Motivv",
@@ -11,8 +12,8 @@ export default function TermsOfService() {
   return (
     <>
       <nav className="site-nav legal-nav">
-        <Link href="/" className="brand">
-          <span>motivv</span>
+        <Link href="/" className="brand" aria-label="Motivv home">
+          <Logo />
         </Link>
         <div className="nav-links">
           <Link href="/">Home</Link>

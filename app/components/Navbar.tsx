@@ -34,9 +34,8 @@ export default function Navbar() {
 
   return (
     <header className={`site-nav${scrolled ? " scrolled" : ""}`}>
-      <Link href="/" className="brand">
+      <Link href="/" className="brand" aria-label="Motivv home">
         <Logo />
-        <span>motivv</span>
       </Link>
       <nav className={`nav-links${open ? " open" : ""}`} aria-label="Primary">
         {links.map((link) => (
